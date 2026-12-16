@@ -1,244 +1,255 @@
-body {
-    background-color: #101820;
-    color: white;
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
     font-family: Arial, sans-serif;
-    text-align: center;
-}
-
-h1 {
-    color: #00ff88;
-    font-size: 45px;
-}
-
-h2 {
-    color: white;
-}
-
-p {
-    font-size: 18px;
-}
-nav {
-    background-color: #1c2b25;
-    padding: 20px;
-    margin-bottom: 30px;
-}
-
-nav a {
-    color: #00ff88;
-    text-decoration: none;
-    margin: 20px;
-    font-size: 18px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: white;
-}
-.sports-section {
-    margin-top: 70px;
-    padding: 30px;
-}
-
-.sports-section h2 {
-    color: #00ff88;
-    font-size: 30px;
-}
-
-.sports-container {
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-    flex-wrap: wrap;
-}
-
-.sports-card {
-    background-color: #1c2b25;
-    padding: 25px;
-    width: 220px;
-    border-radius: 12px;
-    border: 1px solid #00ff88;
-}
-
-.sports-card h3 {
-    color: #00ff88;
-}
-
-.sports-card p {
-    color: white;
-    line-height: 1.6;
-}
-fitness-section {
-    margin-top: 60px;
-    padding: 30px;
-}
-
-.fitness-section h2 {
-    color: #00ff88;
-    font-size: 30px;
-}
-
-.fitness-container {
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-    flex-wrap: wrap;
-}
-
-.fitness-card {
-    background-color: #1c2b25;
-    padding: 25px;
-    width: 220px;
-    border-radius: 12px;
-    border: 1px solid #00ff88;
-}
-
-.fitness-card h3 {
-    color: #00ff88;
-}
-
-.fitness-card p {
-    color: white;
-    line-height: 1.6;
-}
-.nutrition-section {
-    margin-top: 60px;
-    padding: 30px;
-}
-
-.nutrition-section h2 {
-    color: #00ff88;
-    font-size: 30px;
-}
-
-.nutrition-container {
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-    flex-wrap: wrap;
-}
-
-.nutrition-card {
-    background-color: #1c2b25;
-    padding: 25px;
-    width: 220px;
-    border-radius: 12px;
-    border: 1px solid #00ff88;
-}
-
-.nutrition-card h3 {
-    color: #00ff88;
-}
-
-.nutrition-card p {
-    color: white;
-    line-height: 1.6;
-}
-html {
     scroll-behavior: smooth;
 }
 
-.contact-section {
-    margin-top: 60px;
-    padding: 40px;
-    background-color: #1c2b25;
+body {
+    background: #101010;
+    color: white;
 }
 
-.contact-section h2 {
-    color: #00ff88;
-}
-.hero {
-    padding: 70px 20px;
-    background-color: #1c2b25;
-    margin: 20px;
-    border-radius: 15px;
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #080808;
 }
 
-.hero button {
-    background-color: #00ff88;
-    color: black;
-    padding: 15px 30px;
-    border: none;
-    border-radius: 8px;
-    font-size: 17px;
+.logo {
+    font-size: 30px;
     font-weight: bold;
-    cursor: pointer;
+    color: white;
 }
 
-.hero button:hover {
-    background-color: white;
+.logo span,
+footer span {
+    color: #ff4b2b;
 }
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ff4b2b;
+}
+
+/* Hero Section */
 .hero {
-height: 85vh;
-display: flex;
-justify-content: center;
-align-items: center;
-text-align: center;
-background: linear-gradient(135deg, #101820, #243b53);
-color: white;
-padding: 20px;
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background:
+        linear-gradient(90deg, #090909, rgba(0,0,0,0.65)),
+        url("https://images.unsplash.com/photo-1461896836934-ffe607ba8211")
+        center/cover;
 }
 
-.hero-content h1 {
-font-size: 55px;
-margin-bottom: 20px;
-font-weight: bold;
+.hero-content {
+    max-width: 650px;
 }
 
-.hero-content p {
-font-size: 20px;
-margin-bottom: 30px;
+.tagline {
+    color: #ff4b2b;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 20px;
 }
 
-.hero-btn {
-display: inline-block;
-background: #00c853;
-color: white;
-padding: 14px 30px;
-text-decoration: none;
-border-radius: 8px;
-font-weight: bold;
+.hero h2 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
 }
 
-.hero-btn:hover {
-backgr.sports-container {
-    background:#009624;
+.hero-content > p:not(.tagline) {
+    color: #cccccc;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #ff4b2b;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    color: #ff4b2b;
+}
+
+/* Sports Section */
+.sports-section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.section-heading > p {
+    color: #ff4b2b;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.section-heading span {
+    color: #aaaaaa;
 }
 
 .sports-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-    padding: 30px;
+    gap: 30px;
+    margin-top: 45px;
 }
 
+/* Sports Cards */
 .sport-card {
-    background: white;
-    padding: 25px;
-    border-radius: 15px;
-    text-align: center;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
-    transition: transform 0.3s ease;
+    background: #1c1c1c;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    transition: 0.3s;
+    border: 1px solid #333;
 }
 
 .sport-card:hover {
-    transform: translateY(-8px);
+    transform: translateY(-10px);
+    border-color: #ff4b2b;
 }
+
+.sport-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-content h3 {
+    color: #ff4b2b;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.card-content h4 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.card-content p {
+    color: #bbbbbb;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.card-content a {
+    color: #ff4b2b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card-content a:hover {
+    color: white;
+}
+
+/* About Section */
+.about-section {
+    padding: 65px 12%;
+    text-align: center;
+    background: #1b1b1b;
+}
+
+.about-section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    color: #bbbbbb;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+/* Footer */
+footer {
+    background: #080808;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #aaaaaa;
+    margin: 8px;
+}
+
+.copyright {
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* Mobile Responsive */
 @media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 50px 7%;
+    }
+
+    .hero h2 {
+        font-size: 34px;
+    }
 
     .sports-container {
         grid-template-columns: 1fr;
     }
 
-    .hero-content h1 {
-        font-size: 35px;
+    .section-heading h2 {
+        font-size: 28px;
     }
-
-    .hero-content p {
-        font-size: 16px;
-    }
-
-    .sport-card {
-        margin-bottom: 15px;
-    }
-
 }
