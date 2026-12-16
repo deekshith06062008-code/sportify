@@ -421,5 +421,34 @@ footer span {
     <p>© 2026 SPORTIFY. ALL RIGHTS RESERVED.</p>
     <p>BUILT FOR THE LOVE OF SPORTS.</p>
 </footer>
+    <script>
+// SPORTIFY SCROLL ANIMATIONS
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+        }
+    });
+}, {
+    threshold: 0.15
+});
+document.querySelectorAll(
+    "section, .sport-card, .hero-content"
+).forEach(element => {
+    element.classList.add("reveal");
+    observer.observe(element);
+});
+</script>
+<style>
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+</style>
 </body>
 </html>
